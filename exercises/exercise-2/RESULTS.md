@@ -8,15 +8,15 @@
 
 **The prompt/comment I used:**
 
-_(placeholder — paste your minimal prompt here)_
+_write a function to filter CSV rows by column and value_
 
 **What Copilot produced (summary):**
 
-_(placeholder — describe the code and whether it was correct)_
+_the code did the filtering)_
 
 **Problems / gaps:**
 
-_(placeholder)_
+_only the happy path was implemented_
 
 ---
 
@@ -24,11 +24,11 @@ _(placeholder)_
 
 **The prompt/comment I used:**
 
-_(placeholder)_
+_write me code to parse the CSV, trim whitespace, skip empty lines, and filter rows by the given column and value.  Add error  handling for edge cases including headers, blank lines and trimming whitespace_
 
 **What changed compared to Attempt 1:**
 
-_(placeholder)_
+_added error scenarios for validating the input_
 
 ---
 
@@ -36,11 +36,11 @@ _(placeholder)_
 
 **The prompt/JSDoc I used:**
 
-_(placeholder)_
+_write code to filter csv files, handle edge cases such as empty lines, whitespace trimming, missing headers, and malformed rows. Provide a complete JSDoc block with @param, @returns and @example, plus explicit types, then implement._
 
 **What changed compared to Attempt 2:**
 
-_(placeholder)_
+_added extra code and a JSDoc block, better comments as well_
 
 ---
 
@@ -48,8 +48,8 @@ _(placeholder)_
 
 **Which attempt produced the best code, and why?**
 
-_(placeholder)_
+_the thrirs attempt as it covered everyhting_
 
 **One thing I'll do differently when prompting Copilot from now on:**
 
-_(placeholder)_
+_use the plan mode_
