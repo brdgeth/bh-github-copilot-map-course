@@ -61,5 +61,26 @@ describe("test cases API", () => {
     assert.equal(res.status, 404);
   });
 
-  // The agent should add tests here for DELETE /tests/:id.
+  it("deletes a test case and returns 404 when it is fetched again", async () => {
+    const { testCase } = await createTestCase("delete me");
+    const res = await fetch(`${base}/tests/${testCase.id}`, { method: "DELETE" });
+    assert.equal(res.status, 204);
+    assert.equal(await res.text(), "");
+
+    const getRes = await fetch(`${base}/tests/${testCase.id}`);
+    assert.equal(getRes.status, 404);
+
+    const secondDelete = await fetch(`${base}/tests/${testCase.id}`, { method: "DELETE" });
+    assert.equal(secondDelete.status, 404);
+  });
+
+  it("returns 404 when deleting an unknown id", async () => {
+    const res = await fetch(`${base}/tests/9999`, { method: "DELETE" });
+    assert.equal(res.status, 404);
+    assert.deepEqual(await res.json(), { error: "Test case 9999 not found" });
+
+    const invalidId = await fetch(`${base}/tests/not-a-number`, { method: "DELETE" });
+    assert.equal(invalidId.status, 404);
+    assert.deepEqual(await invalidId.json(), { error: "Test case NaN not found" });
+  });
 });
