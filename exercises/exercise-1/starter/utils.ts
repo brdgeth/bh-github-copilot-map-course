@@ -15,8 +15,12 @@
  * @example toTestCaseTitle("login_test_invalid_password") // => "Login Test Invalid Password"
  */
 export function toTestCaseTitle(rawName: string): string {
-  // TODO: implement
-  throw new Error("not implemented");
+  // write a test to test the title
+  return rawName
+    .split("_")
+    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(" ");
+
 }
 
 /**
@@ -25,8 +29,12 @@ export function toTestCaseTitle(rawName: string): string {
  * @example tagFrequencies(["smoke", "regression", "smoke"]) // => { smoke: 2, regression: 1 }
  */
 export function tagFrequencies(tags: string[]): Record<string, number> {
-  // TODO: implement
-  throw new Error("not implemented");
+  // write a function to count the frequency of each tag
+  const frequencies: Record<string, number> = {};
+  for (const tag of tags) {
+    frequencies[tag] = (frequencies[tag] || 0) + 1;
+  }
+  return frequencies;
 }
 
 /**
@@ -36,8 +44,8 @@ export function tagFrequencies(tags: string[]): Record<string, number> {
  * @example clamp(12, 0, 3) // => 3
  */
 export function clamp(value: number, low: number, high: number): number {
-  // TODO: implement
-  throw new Error("not implemented");
+  // write a function to constrain the value to the inclusive range [low, high]
+  return Math.min(Math.max(value, low), high);
 }
 
 /**
@@ -47,12 +55,16 @@ export function clamp(value: number, low: number, high: number): number {
  * Select it in the editor and run `/fix` in Copilot Chat or Cmd+I and type `/fix`.
  */
 export function averageTestDurationMs(durationsMs: number[]): number {
+  // fix: this function should divide by the correct number of durations
+  if (durationsMs.length === 0) {
+    return 0;
+  }
   let total = 0;
   for (const n of durationsMs) {
     total += n;
   }
   // Bug: dividing by the wrong value
-  return total / (durationsMs.length - 1);
+  return total / durationsMs.length;
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
