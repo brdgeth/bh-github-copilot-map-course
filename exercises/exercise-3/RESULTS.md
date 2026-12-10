@@ -14,24 +14,24 @@ Valid demo credentials: `standard_user` / `secret_sauce`
 
 ## Run 1 — Auto
 
-- **Model shown in picker:** _(placeholder — e.g. "Auto")_
-- **Time to a working test:** _(placeholder)_
-- **Correctness / rework needed:** _(placeholder)_
-- **Notes:** _(placeholder)_
+- **Model shown in picker:** _Auto_
+- **Time to a working test:** _139ms and 140ms_
+- **Correctness / rework needed:** _None required_
+- **Notes:** _None_
 
 ## Run 2 — Fast / lightweight model
 
-- **Model used:** _(placeholder — e.g. Claude Haiku, GPT-mini-class)_
-- **Time to a working test:** _(placeholder)_
-- **Correctness / rework needed:** _(placeholder)_
-- **Notes:** _(placeholder)_
+- **Model used:** _Claude Haiku_
+- **Time to a working test:** _139ms and 140ms_
+- **Correctness / rework needed:** _None requried_
+- **Notes:** _None_
 
 ## Run 3 — Reasoning model
 
-- **Model used:** _(placeholder — e.g. Claude Opus, a GPT reasoning/o-series model)_
-- **Time to a working test:** _(placeholder)_
-- **Correctness / rework needed:** _(placeholder)_
-- **Notes:** _(placeholder)_
+- **Model used:** _Claude Sonnet_
+- **Time to a working test:** _137ms and 139ms_
+- **Correctness / rework needed:** _None requried_
+- **Notes:** _None_
 
 ---
 
@@ -39,8 +39,8 @@ Valid demo credentials: `standard_user` / `secret_sauce`
 
 **Which tier would you reach for day-to-day, and why?**
 
-_(placeholder)_
+_the cheapest_
 
 **When is it worth stepping up to a reasoning model?**
 
-_(placeholder)_
+_no, not for this particualr use case_

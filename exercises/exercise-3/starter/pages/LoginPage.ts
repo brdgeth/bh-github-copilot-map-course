@@ -20,31 +20,27 @@ export class LoginPage {
 
   constructor(page: Page) {
     this.page = page;
-    // TODO: define locators for the username, password, button,
-    // welcome message and error message.
   }
 
   /** Navigate to the login page. */
   async goto(): Promise<void> {
-    // TODO: implement (hint: this.page.goto("/"))
-    throw new Error("not implemented");
+    await this.page.goto("/");
   }
 
   /** Fill in the credentials and submit the form. */
   async login(username: string, password: string): Promise<void> {
-    // TODO: implement
-    throw new Error("not implemented");
+    await this.page.locator("#username").fill(username);
+    await this.page.locator("#password").fill(password);
+    await this.page.locator("#login-button").click();
   }
 
-  /** Return the visible welcome message text after a successful login. */
+  /** Return the welcome message locator after a successful login. */
   welcomeMessage(): Locator {
-    // TODO: implement
-    throw new Error("not implemented");
+    return this.page.locator("#welcome");
   }
 
   /** Return the visible error message locator after a failed login. */
   errorMessage(): Locator {
-    // TODO: implement
-    throw new Error("not implemented");
+    return this.page.locator("#error");
   }
 }
